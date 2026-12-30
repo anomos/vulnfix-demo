@@ -1,0 +1,10 @@
+{
+  "name": "vulnfix-demo",
+  "version": "1.0.0",
+  "description": "Deliberately outdated sample for a vulnerability-fix demo",
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "dependencies": { "lodash": "4.17.20" }
+}
