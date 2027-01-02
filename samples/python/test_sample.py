@@ -1,11 +1,11 @@
 import unittest
 
-import yaml
+from urllib3.util import parse_url
 
 
 class SampleTest(unittest.TestCase):
-    def test_reads_a_value(self):
-        self.assertEqual(yaml.safe_load("a: 1"), {"a": 1})
+    def test_reads_a_host(self):
+        self.assertEqual(parse_url("https://example.com/a").host, "example.com")
 
 
 if __name__ == "__main__":
