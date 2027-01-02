@@ -14,7 +14,7 @@ GEM
     prism (2.3.0-x86_64-darwin)
     prism (2.3.0-x86_64-linux-gnu)
     prism (2.3.0-x86_64-linux-musl)
-    rack (2.0.1)
+    rack (2.2.19)
     rake (13.4.2)
 
 PLATFORMS
@@ -30,7 +30,7 @@ PLATFORMS
 
 DEPENDENCIES
   minitest
-  rack (= 2.0.1)
+  rack (= 2.2.19)
   rake
 
 BUNDLED WITH
