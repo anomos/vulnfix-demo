@@ -1,6 +1,11 @@
 lockfileVersion: '9.0'
 
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
 importers:
+
   .:
     dependencies:
       axios:
@@ -8,8 +13,26 @@ importers:
         version: 0.21.0
 
 packages:
+
   axios@0.21.0:
     resolution: {integrity: sha512-fmkJBknJKoZwem3/IKSSLpkdNXZeBu5Q7GA/aRsr2btgrptmSCxi2oFjZHqGdK9DoTil9PIHlPIZw2EcRJXRvw==}
+    deprecated: Critical security vulnerability fixed in v0.21.1. For more information, see https://github.com/axios/axios/pull/3410
+
+  follow-redirects@1.16.3:
+    resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
+    engines: {node: '>=4.0'}
+    peerDependencies:
+      debug: '*'
+    peerDependenciesMeta:
+      debug:
+        optional: true
 
 snapshots:
-  axios@0.21.0: {}
+
+  axios@0.21.0:
+    dependencies:
+      follow-redirects: 1.16.3
+    transitivePeerDependencies:
+      - debug
+
+  follow-redirects@1.16.3: {}
