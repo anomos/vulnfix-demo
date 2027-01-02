@@ -1,1 +1,1 @@
-{"name":"sample-pnpm","version":"1.0.0","scripts":{"test":"node --test"},"dependencies":{"axios":"0.21.0"}}
+{"name":"sample-pnpm","version":"1.0.0","scripts":{"test":"node --test"},"dependencies":{"axios":"0.30.0"}}
