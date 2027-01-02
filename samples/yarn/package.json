@@ -1,1 +1,10 @@
-{"name":"sample-yarn","version":"1.0.0","scripts":{"test":"node --test"},"dependencies":{"minimist":"1.2.5"}}
+{
+  "name": "sample-yarn",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "minimist": "1.2.6"
+  }
+}
